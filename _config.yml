@@ -1,0 +1,8 @@
+title: Duel Of Gaia
+description: Legal documents for Duel Of Gaia
+theme: jekyll-theme-minimal
+lang: en
+
+# Repository files that should not be published to the site.
+exclude:
+  - README.md
